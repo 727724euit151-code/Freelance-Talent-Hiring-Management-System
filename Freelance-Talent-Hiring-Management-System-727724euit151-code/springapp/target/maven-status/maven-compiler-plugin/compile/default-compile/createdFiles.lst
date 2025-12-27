@@ -1,0 +1,10 @@
+com/examly/springapp/controller/JobApplicationController.class
+com/examly/springapp/SpringappApplication.class
+com/examly/springapp/model/Department.class
+com/examly/springapp/repository/DepartmentRepository.class
+com/examly/springapp/repository/JobPositionRepository.class
+com/examly/springapp/controller/JobPositionController.class
+com/examly/springapp/model/JobApplication.class
+com/examly/springapp/model/JobPosition.class
+com/examly/springapp/repository/JobApplicationRepository.class
+com/examly/springapp/controller/RestController.class
